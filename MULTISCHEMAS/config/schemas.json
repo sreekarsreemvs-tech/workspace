@@ -1,0 +1,41 @@
+{
+  "warehouse_db": "multischema_warehouse_poc",
+  "metadata_db": "multischema_warehouse_poc_metadata",
+  "schemas": [
+    {
+      "source_db": "c1s1_billing_crm_dev_starrocks",
+      "schema_prefix": "crm",
+      "description": "CRM and billing data",
+      "priority": 1,
+      "sync_interval_minutes": 2,
+      "enabled": true
+    },
+    {
+      "source_db": "test_schema_2",
+      "schema_prefix": "test2",
+      "description": "Test schema 2 for POC",
+      "priority": 2,
+      "sync_interval_minutes": 5,
+      "enabled": false
+    },
+    {
+      "source_db": "test_schema_3",
+      "schema_prefix": "test3",
+      "description": "Test schema 3 for POC",
+      "priority": 3,
+      "sync_interval_minutes": 10,
+      "enabled": false
+    }
+  ],
+  "automation_features": {
+    "auto_classification": true,
+    "schema_change_detection": true,
+    "auto_rebuild_on_change": true,
+    "orphan_cleanup": true
+  },
+  "performance_limits": {
+    "max_parallel_tables": 10,
+    "batch_size": 1000,
+    "query_timeout_seconds": 300
+  }
+}

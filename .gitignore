@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Database & Data
+*.db
+*.sqlite
+*.sql.bak
+metastore_db/
+derby.log
+warehouse_discovery_results.json
+results/*.json
+
+# Spark
+spark-warehouse/
+spark_install/
+spark-*.tgz
+
+# Generated Files
+generated/
+archive/old_outputs/
+refresh_output.txt
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Large binary files
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.rar
+
+# Test outputs
+test_output/
+*.test
+
+# Backup files
+*.bak
+*.backup
+*~

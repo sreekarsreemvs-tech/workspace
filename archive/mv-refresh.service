@@ -1,0 +1,16 @@
+[Unit]
+Description=StarRocks Materialized View Auto-Refresh Service
+After=network.target
+
+[Service]
+Type=simple
+User=voltus-wave
+WorkingDirectory=/home/voltus-wave/starrocks
+ExecStart=/usr/bin/python3 /home/voltus-wave/starrocks/mv_refresh_service.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
